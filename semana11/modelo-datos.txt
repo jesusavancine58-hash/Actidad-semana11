@@ -1,0 +1,26 @@
+Entidad: Incidencia
+
+Campos principales:
+- id
+- titulo
+- descripcion
+- categoria
+- fecha_creacion
+- estado
+- ciudadano_id
+
+Propósito:
+Guardar los reportes o incidencias registradas por los ciudadanos para darles seguimiento dentro del sistema comunitario y permitir su gestión por parte del equipo de veeduría.
+
+
+Entidad: Usuario
+
+Campos principales:
+- id
+- nombre
+- correo
+- rol
+- fecha_registro
+
+Propósito:
+Administrar la información de las personas que interactúan con la plataforma, diferenciando sus roles (ciudadano, coordinador o veedor) para controlar el acceso y las acciones dentro del sistema.

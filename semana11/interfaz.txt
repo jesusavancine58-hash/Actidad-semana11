@@ -1,0 +1,9 @@
+La interfaz de la plataforma sería sencilla y enfocada en la participación comunitaria. Tendría un formulario para crear una nueva causa, donde el usuario pueda ingresar un título, una descripción y la fecha de creación.
+
+También incluiría una vista principal con la lista de causas disponibles, para que los usuarios puedan leerlas y conocer los problemas o iniciativas activas en la comunidad.
+
+Cada causa contaría con un botón de “Apoyar” que permita a los usuarios expresar su respaldo de forma rápida.
+
+Además, cada causa mostraría un contador de apoyos en tiempo real, indicando cuántas personas han participado.
+
+La interfaz debe ser clara, intuitiva y no mostrar información privada de los usuarios para proteger su seguridad y privacidad.
